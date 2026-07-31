@@ -1,1 +1,7 @@
 O GitHub é uma plataforma online de hospedagem de código-fonte e arquivos na nuvem que usa o sistema de controle de versão Git.
+Ele permite que pessoas e equipes armazenem projetos, acompanhem alterações, corrijam erros e trabalhem juntos no mesmo código de qualquer lugar do mundo.
+Principais Conceitos
+Repositório: O local onde todos os arquivos e o histórico do seu projeto ficam salvos.
+Commit: O registro oficial de uma alteração salva no projeto.
+Branch: Uma ramificação do código que permite testar mudanças sem alterar o projeto principal.
+Pull Request: Uma solicitação para revisar e juntar o código novo ao projeto principal.

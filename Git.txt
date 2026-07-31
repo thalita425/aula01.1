@@ -1,1 +1,2 @@
 O GitHub é uma plataforma online de hospedagem de código-fonte e arquivos na nuvem que usa o sistema de controle de versão Git.
+Ele permite que pessoas e equipes armazenem projetos, acompanhem alterações, corrijam erros e trabalhem juntos no mesmo código de qualquer lugar do mundo.
